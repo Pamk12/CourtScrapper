@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+celery
+redis
+selenium
+webdriver-manager
+beautifulsoup4
+python-multipart 
+jinja2
